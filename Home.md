@@ -7,4 +7,4 @@ dsapp.sh is designed to be a server-side tool aimed to help customers and engine
 
 Please explore these wiki pages for more details!
 
-![Main Menu](https://www.dropbox.com/s/jh1j60amd9nkqp9/2014-09-03_09-55-30.png?dl=0)
+![Main Menu](https://www.dropbox.com/s/jh1j60amd9nkqp9/2014-09-03_09-55-30.png?dl=1)
