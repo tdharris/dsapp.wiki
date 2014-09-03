@@ -1,4 +1,4 @@
-[Home](https://github.com/tdharris/dsapp/wiki)
+[dsapp Home](https://github.com/tdharris/dsapp/wiki)
 
 1. [Logs](https://github.com/tdharris/dsapp/wiki/logs)
 
