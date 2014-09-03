@@ -1,7 +1,5 @@
 [dsapp Home](https://github.com/tdharris/dsapp/wiki)
 
-[CLI Options](https://github.com/tdharris/dsapp/wiki/dsapp-CLI-Options)
-
 1. [Logs](https://github.com/tdharris/dsapp/wiki/logs)
 
 1. [Register & Update](https://github.com/tdharris/dsapp/wiki/-Update)
@@ -13,3 +11,5 @@
 1. [User Issues](https://github.com/tdharris/dsapp/wiki/User-Issues)
 
 1. [Checks & Queries](https://github.com/tdharris/dsapp/wiki/checks)
+
+[CLI Options](https://github.com/tdharris/dsapp/wiki/dsapp-CLI-Options)
