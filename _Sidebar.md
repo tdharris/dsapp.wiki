@@ -8,6 +8,6 @@
 
 1. [Certificates](https://github.com/tdharris/dsapp/wiki/certificates)
 
-1. [User Issues](https://github.com/tdharris/dsapp/wiki/user)
+1. [User Issues](https://github.com/tdharris/dsapp/wiki/User-Issues)
 
 1. [Checks & Queries](https://github.com/tdharris/dsapp/wiki/checks)
