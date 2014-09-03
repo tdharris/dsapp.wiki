@@ -1,7 +1,9 @@
 ### Welcome to the dsapp wiki!
 Created by Tyler Harris and Shane Nielson
 
-download url: [ftp://ftp.novell.com/outgoing/dsapp.tgz](ftp://ftp.novell.com/outgoing/dsapp.tgz)
+Public download url:
+[ftp://ftp.novell.com/outgoing/dsapp.tgz](ftp://ftp.novell.com/outgoing/dsapp.tgz)
+<br>_Note: The dsapp-test.sh version found in the git repository is for development purposes only._
 
 dsapp.sh is designed to be a server-side tool aimed to help customers and engineers troubleshoot and solve common support issues for the Novell DataSync product according to KCS standards. Many of the features found in dsapp automate the processes defined in Technical Information Documents (TIDs). The purpose of this tool is to make these procedures simpler.
 
