@@ -1,4 +1,5 @@
 [dsapp Home](https://github.com/tdharris/dsapp/wiki)
+[CLI Options](https://github.com/tdharris/dsapp/wiki/dsapp-CLI-Options)
 
 1. [Logs](https://github.com/tdharris/dsapp/wiki/logs)
 
