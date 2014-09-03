@@ -4,4 +4,10 @@
 
 1. [Register & Update](https://github.com/tdharris/dsapp/wiki/-Update)
 
-1. Logs
+1. [Database](https://github.com/tdharris/dsapp/wiki/database)
+
+1. [Certificates](https://github.com/tdharris/dsapp/wiki/certificates)
+
+1. [User Issues](https://github.com/tdharris/dsapp/wiki/user)
+
+1. [Checks & Queries](https://github.com/tdharris/dsapp/wiki/checks)
