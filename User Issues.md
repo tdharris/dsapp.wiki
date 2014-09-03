@@ -8,8 +8,10 @@
 1. GroupWise checks options...
    * Check GroupWise Folder Structure
       * See Step 2 of [TID 7012677](https://www.novell.com/support/kb/doc.php?id=7012677) - Unable to sync mail, contacts, or calendar
+      * This attempts to remotely check the groupwise folder structure through SOAP. This doesn't always work..
    * Remote GWCheck DELDUPFOLDERS (beta)
       * See Step 1 of [TID 7012677](https://www.novell.com/support/kb/doc.php?id=7012677) - Unable to sync mail, contacts, or calendar
+      * This attempts to remotely perform a GWCheck with DELDUPFOLDERS Option for a specific user. This doesn't always work..
 1. Remove & reinitialize users options...
    * Force remove user/group db references
       * See [TID 7008852](https://www.novell.com/support/kb/doc.php?id=7008852) - How to delete the user completely from Mobility Database
