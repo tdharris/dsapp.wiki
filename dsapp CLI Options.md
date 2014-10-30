@@ -33,3 +33,5 @@
        -db   --database      Change database password
 
        -ch   --changeHost    Set previous hostname to fix encryption
+
+       -in   --install       Dump / Install Mobility Menu
