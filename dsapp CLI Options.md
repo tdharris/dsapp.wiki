@@ -7,6 +7,10 @@
              --version       Report dsapp version
 
              --debug         Toggles dsapp log debug level [false]
+             
+             --bug           Report a issue for dsapp
+
+             --updateDsapp   Updates dsapp to latest version
 
        -au   --autoUpdate    Toggles dsapp autoUpdate [true]
 
