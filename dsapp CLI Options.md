@@ -34,4 +34,4 @@
 
        -ch   --changeHost    Set previous hostname to fix encryption
 
-       -in   --install       Dump / Install Mobility Menu
+       -re   --restore       Backup / Restore Mobility Menu
