@@ -1,3 +1,4 @@
+<i>Note: An improved python version has been written to replace this bash dsapp: https://github.com/snielson/dsapp_python/wiki</i>
 ### Welcome to the dsapp wiki!
 Created by Tyler Harris and Shane Nielson
 
